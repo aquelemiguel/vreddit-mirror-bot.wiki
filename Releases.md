@@ -1,5 +1,5 @@
 | Update | Changes |
 |:--------:|---------|
-| **v1.2** | • Mirror quality greatly increased!<br>• Handled pesky unhandled exceptions.
-| **v1.1** | • Added video size instead of 'Desktop' and 'Mobile' tags<br>• Switched from .mobile-mp4 to regular .mp4<br>• Major code restructuring to fix some links not uploading<br>• There's now a counter of every successful conversion!<br>• Bug fixes<br>
+| **v1.2** | • Mirror quality greatly increased<br>• Handled pesky unhandled exceptions
+| **v1.1** | • Added video size instead of 'Desktop' and 'Mobile' tags<br>• Switched from .mobile-mp4 to regular .mp4<br>• Major code restructuring to fix some links not uploading<br>• There's now a counter of every successful conversion<br>• Bug fixes<br>
 | **v1.0** | • Initial release |
