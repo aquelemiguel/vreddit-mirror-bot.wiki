@@ -1,5 +1,5 @@
 # Donations
-[![Donate here.](https://i.imgur.com/kQDl338.png)](https://www.paypal.me/aquelemiguel/)  
+[![Donate here.](https://i.imgur.com/LWKBxpK.png)](https://www.paypal.me/aquelemiguel/)  
 
 These donations pretty much **pay for the electricity** spent by leaving the computer on all night running the bot.
 
