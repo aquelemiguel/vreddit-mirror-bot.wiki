@@ -7,4 +7,7 @@ Independently of the money, **I appreciate every single message you guys send me
 
 
 Here's a list of **very handsome people** that supported me:
-* **0.40€** - Dank memes
+* **5.00$** - Matthew Shultz  
+> I love you you fucking fuck face
+* **0.40€** - Dank memes  
+> I don't have any more sorry
