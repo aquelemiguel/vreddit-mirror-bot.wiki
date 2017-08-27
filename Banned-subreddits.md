@@ -1,5 +1,6 @@
 Collecting these kinda makes me feel like a badass.
 * r/aww
+* r/CallOfDuty
 * r/CODZombies
 * r/EliteDangerous
 * r/ffxiv
