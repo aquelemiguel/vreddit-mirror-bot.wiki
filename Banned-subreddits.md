@@ -1,4 +1,4 @@
-Collecting these kinda makes me feel like a badass.
+Collecting these kinda makes me feel like a badass:
 * r/aww
 * r/CODZombies
 * r/EliteDangerous
