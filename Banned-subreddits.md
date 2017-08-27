@@ -1,10 +1,10 @@
-Collecting these kinda makes me feel like a badass:
+Collecting these kinda makes me feel like a badass.
 * r/aww
 * r/CODZombies
 * r/EliteDangerous
 * r/ffxiv
 * r/funny
-* r/motorcycles
 * r/guns
 * r/Minecraft
+* r/motorcycles
 * r/WWII
