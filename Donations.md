@@ -1,4 +1,4 @@
-[![Donate here.](https://i.imgur.com/GIBMC8f.png)](https://www.paypal.me/aquelemiguel/)  
+[![Donate here.](http://i.imgur.com/VXE5gzs.png)](https://www.paypal.me/aquelemiguel/)  
 
 These donations pretty much **pay for the electricity** spent by leaving the computer on all night running the bot.
 
