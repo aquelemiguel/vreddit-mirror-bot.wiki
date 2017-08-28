@@ -1,6 +1,6 @@
 | Update | Changes |
 |:--------:|---------|
-| **v1.4** | • Now uploads to Streamable for videos with sound!
+| **v1.4** | • Streamable uploads for videos with sound!
 | **v1.3** | • Added a subreddit blacklist<br>• Multiple concurrent uploads now allowed
 | **v1.2** | • Mirror quality greatly increased<br>• Handled pesky unhandled exceptions
 | **v1.1** | • Added video size instead of 'Desktop' and 'Mobile' tags<br>• Switched from .mobile-mp4 to regular .mp4<br>• Major code restructuring to fix some links not uploading<br>• There's now a counter of every successful conversion<br>• Bug fixes<br>
