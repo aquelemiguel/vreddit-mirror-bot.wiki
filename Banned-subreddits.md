@@ -1,5 +1,7 @@
 Collecting these kinda makes me feel like a badass.
+* r/amateurradio
 * r/Android
+* r/australia
 * r/aww
 * r/CallOfDuty
 * r/cars
