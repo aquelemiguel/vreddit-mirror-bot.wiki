@@ -13,5 +13,6 @@ Collecting these kinda makes me feel like a badass.
 * r/guns
 * r/Minecraft
 * r/motorcycles
+* r/Music
 * r/StoppedWorking
 * r/WWII
