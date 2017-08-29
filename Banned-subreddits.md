@@ -3,6 +3,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Android
 * r/australia
 * r/aww
+* r/blackops3
 * r/CallOfDuty
 * r/cars
 * r/CODZombies
