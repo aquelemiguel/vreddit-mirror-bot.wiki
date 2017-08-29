@@ -19,6 +19,8 @@ Collecting these kinda makes me feel like a badass.
 * r/Minecraft
 * r/motorcycles
 * r/Music
+* r/Overwatch_Memes
 * r/retrobattlestations
 * r/StoppedWorking
+* r/travel
 * r/WWII
