@@ -1,6 +1,9 @@
 Collecting these kinda makes me feel like a badass.
 * r/amateurradio
 * r/Android
+* r/AnimalsBeingBros
+* r/AnimalsBeingDerps
+* r/AnimalsBeingJerks
 * r/australia
 * r/aww
 * r/blackops3
@@ -12,8 +15,10 @@ Collecting these kinda makes me feel like a badass.
 * r/ffxiv
 * r/funny
 * r/guns
+* r/holdmybeer
 * r/Minecraft
 * r/motorcycles
 * r/Music
+* r/retrobattlestations
 * r/StoppedWorking
 * r/WWII
