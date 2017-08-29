@@ -14,6 +14,7 @@ Collecting these kinda makes me feel like a badass.
 * r/EliteDangerous
 * r/ffxiv
 * r/funny
+* r/gifs
 * r/guns
 * r/holdmybeer
 * r/Minecraft
