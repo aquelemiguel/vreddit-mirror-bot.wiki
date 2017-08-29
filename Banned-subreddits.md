@@ -19,6 +19,7 @@ Collecting these kinda makes me feel like a badass.
 * r/holdmybeer
 * r/Minecraft
 * r/motorcycles
+* r/Muse
 * r/Music
 * r/Overwatch_Memes
 * r/retrobattlestations
