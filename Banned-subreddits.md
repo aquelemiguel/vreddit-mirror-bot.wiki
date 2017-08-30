@@ -22,6 +22,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Muse
 * r/Music
 * r/Overwatch_Memes
+* r/OWConsole
 * r/retrobattlestations
 * r/StoppedWorking
 * r/travel
