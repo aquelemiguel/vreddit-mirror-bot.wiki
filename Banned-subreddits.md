@@ -19,6 +19,7 @@ Collecting these kinda makes me feel like a badass.
 * r/guns
 * r/HadToHurt
 * r/holdmybeer
+* r/Infinitewarfare
 * r/MarioMaker
 * r/Minecraft
 * r/motorcycles
