@@ -5,7 +5,7 @@ Donations pretty much **pay for the electricity** spent by leaving the computer 
 I'm taking a degree on computer engineering and it **means the world for me** knowing people find my work useful.  
 Independently of the money, **I appreciate every single message you guys send me.**  
 
-Here's a list of **very handsome people** that supported me:
+Here's a list of **very handsome people** who supported me:
 
 | Amount | Name | Message |
 | ------------- |:-------------:|:-----|
