@@ -17,7 +17,9 @@ Collecting these kinda makes me feel like a badass.
 * r/gifs
 * r/greenday
 * r/guns
+* r/HadToHurt
 * r/holdmybeer
+* r/MarioMaker
 * r/Minecraft
 * r/motorcycles
 * r/Muse
