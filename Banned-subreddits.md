@@ -20,6 +20,7 @@ Collecting these kinda makes me feel like a badass.
 * r/HadToHurt
 * r/holdmybeer
 * r/Infinitewarfare
+* r/magicTCG
 * r/MarioMaker
 * r/Minecraft
 * r/motorcycles
