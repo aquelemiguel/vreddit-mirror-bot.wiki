@@ -29,6 +29,7 @@ Collecting these kinda makes me feel like a badass.
 * r/OWConsole
 * r/Rabbits
 * r/retrobattlestations
+* r/sanantonio
 * r/StoppedWorking
 * r/travel
 * r/WWII
