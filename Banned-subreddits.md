@@ -32,4 +32,5 @@ Collecting these kinda makes me feel like a badass.
 * r/sanantonio
 * r/StoppedWorking
 * r/travel
+* r/Unexpected
 * r/WWII
