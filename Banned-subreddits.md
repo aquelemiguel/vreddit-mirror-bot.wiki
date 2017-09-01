@@ -6,6 +6,7 @@ Collecting these kinda makes me feel like a badass.
 * r/AnimalsBeingJerks
 * r/australia
 * r/aww
+* r/beer
 * r/blackops3
 * r/CallOfDuty
 * r/cars
