@@ -1,6 +1,7 @@
 Collecting these kinda makes me feel like a badass.
 * r/amateurradio
 * r/Android
+* r/AndroidGaming
 * r/AnimalsBeingBros
 * r/AnimalsBeingDerps
 * r/AnimalsBeingJerks
