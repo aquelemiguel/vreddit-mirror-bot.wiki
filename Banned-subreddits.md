@@ -11,6 +11,7 @@ Collecting these kinda makes me feel like a badass.
 * r/blackops3
 * r/CallOfDuty
 * r/cars
+* r/CODModernWarfare
 * r/CODZombies
 * r/dataisbeautiful
 * r/EliteDangerous
@@ -31,6 +32,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Overwatch_Memes
 * r/OWConsole
 * r/Rabbits
+* r/radiohead
 * r/retrobattlestations
 * r/sanantonio
 * r/StoppedWorking
