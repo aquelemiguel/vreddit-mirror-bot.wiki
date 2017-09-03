@@ -8,6 +8,7 @@ Collecting these kinda makes me feel like a badass.
 * r/australia
 * r/aww
 * r/beer
+* r/Bestbuy
 * r/blackops3
 * r/CallOfDuty
 * r/cars
