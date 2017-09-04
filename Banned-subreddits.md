@@ -33,6 +33,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Neverwinter
 * r/Overwatch_Memes
 * r/OWConsole
+* r/philosophy
 * r/Rabbits
 * r/radiohead
 * r/retrobattlestations
