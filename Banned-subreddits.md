@@ -19,6 +19,7 @@ Collecting these kinda makes me feel like a badass.
 * r/ffxiv
 * r/funny
 * r/gifs
+* r/GooglePixel
 * r/greenday
 * r/guns
 * r/HadToHurt
