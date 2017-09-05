@@ -23,6 +23,7 @@ Collecting these kinda makes me feel like a badass.
 * r/guns
 * r/HadToHurt
 * r/holdmybeer
+* r/homeautomation
 * r/Infinitewarfare
 * r/magicTCG
 * r/MarioMaker
