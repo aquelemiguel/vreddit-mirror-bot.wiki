@@ -1,6 +1,6 @@
 | Update | Changes |
 |:--------:|---------|
-| **v1.4.1** | • Automatic cached media deletion after upload.<br>• Tidied the code. [@tag-them](https://github.com/tag-them) helped.
+| **v1.4.1** | • Automatic cached media deletion after upload<br>• Tidied the code, [@tag-them](https://github.com/tag-them) helped
 | **v1.4** | • Uploads to Streamable for videos with sound!
 | **v1.3** | • Added a subreddit blacklist<br>• Multiple concurrent uploads now allowed
 | **v1.2** | • Mirror quality greatly increased<br>• Handled pesky unhandled exceptions
