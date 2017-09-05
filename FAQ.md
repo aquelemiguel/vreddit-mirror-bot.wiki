@@ -3,7 +3,7 @@ Currently, I'm hosting GIF type videos (no sound) on **Gfycat** and non-GIF on *
 
 ### I can't open any link! Bad bot!
 If you're using an iPhone, **WEBM isn't supported**.  
-If you're having any issues, **[PM me](https://www.reddit.com/message/compose?to=blinkroot)** your device, app and problematic link. Screenshots are also welcome.
+If you're still having any issues, **[PM me](https://www.reddit.com/message/compose?to=blinkroot)** your device, app and problematic link. Screenshots are also welcome.
 
 ### Why not Imgur?
 As of now, Imgur **does not support video** uploads.  
