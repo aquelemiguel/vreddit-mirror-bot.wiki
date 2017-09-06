@@ -42,6 +42,7 @@ Collecting these kinda makes me feel like a badass.
 * r/radiohead
 * r/retrobattlestations
 * r/sanantonio
+* r/spaceengineers
 * r/StoppedWorking
 * r/travel
 * r/Unexpected
