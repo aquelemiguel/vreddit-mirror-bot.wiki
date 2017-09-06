@@ -3,7 +3,6 @@ Collecting these kinda makes me feel like a badass.
 * r/Android
 * r/AndroidGaming
 * r/AnimalsBeingBros
-* r/AnimalsBeingDerps
 * r/AnimalsBeingJerks
 * r/australia
 * r/aww
