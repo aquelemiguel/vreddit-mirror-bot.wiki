@@ -29,6 +29,7 @@ Collecting these kinda makes me feel like a badass.
 * r/MarioMaker
 * r/Minecraft
 * r/motorcycles
+* r/movies
 * r/Muse
 * r/Music
 * r/Naruto
@@ -47,5 +48,6 @@ Collecting these kinda makes me feel like a badass.
 * r/travel
 * r/Unexpected
 * r/vainglorygame
-* r/xboxone
 * r/WWII
+* r/xboxone
+* r/youtubehaiku
