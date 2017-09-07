@@ -46,4 +46,6 @@ Collecting these kinda makes me feel like a badass.
 * r/StoppedWorking
 * r/travel
 * r/Unexpected
+* r/vainglorygame
+* r/xboxone
 * r/WWII
