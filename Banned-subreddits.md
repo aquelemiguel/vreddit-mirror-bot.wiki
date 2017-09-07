@@ -39,6 +39,7 @@ Collecting these kinda makes me feel like a badass.
 * r/OWConsole
 * r/playark
 * r/philosophy
+* r/phoenix
 * r/Rabbits
 * r/radiohead
 * r/retrobattlestations
