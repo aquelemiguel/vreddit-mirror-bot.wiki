@@ -1,4 +1,4 @@
-[![Donate here.](https://img.shields.io/badge/PayPal-3-blue.svg?style=flat)](https://www.paypal.me/aquelemiguel/) 
+[![Donate here.](https://i.imgur.com/PS49MjU.png)](https://www.paypal.me/aquelemiguel/) 
 
 Donations pretty much **pay for the electricity** spent by leaving the computer on all night running the bot.
 
