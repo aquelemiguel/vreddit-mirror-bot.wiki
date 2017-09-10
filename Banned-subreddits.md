@@ -15,6 +15,7 @@ Collecting these kinda makes me feel like a badass.
 * r/CODZombies
 * r/dataisbeautiful
 * r/EliteDangerous
+* r/exmormon
 * r/ffxiv
 * r/funny
 * r/gifs
@@ -43,6 +44,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Rabbits
 * r/radiohead
 * r/retrobattlestations
+* r/Romania
 * r/sanantonio
 * r/spaceengineers
 * r/StoppedWorking
