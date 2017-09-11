@@ -14,6 +14,7 @@ Collecting these kinda makes me feel like a badass.
 * r/CODModernWarfare
 * r/CODZombies
 * r/dataisbeautiful
+* r/DIY
 * r/EliteDangerous
 * r/exmormon
 * r/ffxiv
