@@ -47,6 +47,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Romania
 * r/sanantonio
 * r/spaceengineers
+* r/splatoon
 * r/StoppedWorking
 * r/thelastofus
 * r/travel
