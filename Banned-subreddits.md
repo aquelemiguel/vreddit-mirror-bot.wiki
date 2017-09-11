@@ -48,6 +48,7 @@ Collecting these kinda makes me feel like a badass.
 * r/sanantonio
 * r/spaceengineers
 * r/StoppedWorking
+* r/thelastofus
 * r/travel
 * r/Unexpected
 * r/vainglorygame
