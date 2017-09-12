@@ -18,6 +18,7 @@ Collecting these kinda makes me feel like a badass.
 * r/EliteDangerous
 * r/exmormon
 * r/ffxiv
+* r/food
 * r/funny
 * r/gifs
 * r/GooglePixel
