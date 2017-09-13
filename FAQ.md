@@ -13,9 +13,9 @@ Additionally, Imgur's API **caps me at 1250 uploads** per day, although it feels
 ### Why would a mirror be better quality?
 It has consistently better quality. **[Here's a simplified explanation.](https://www.reddit.com/r/nonononoyes/comments/6xhai5/my_and_my_pups_narrow_miss_during_a_storm/dmg6xbh/)**
 
-## Bad bot!
+### Bad bot!
 This is counter-productive. If you're having any issues, use the [feedback button](https://www.reddit.com/message/compose?to=blinkroot).  
 If you're one of those *"Reddit is for people, not robots!"* type of person, block it. Way easier.
 
-## Are you hosting this yourself?
+### Are you hosting this yourself?
 Yes. If you wish to cover the electricity costs, **[support me here](https://www.paypal.me/aquelemiguel/)**.
