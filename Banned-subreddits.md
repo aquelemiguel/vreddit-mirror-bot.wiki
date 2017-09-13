@@ -8,7 +8,9 @@ Collecting these kinda makes me feel like a badass.
 * r/aww
 * r/beer
 * r/Bestbuy
+* r/BigBrother
 * r/blackops3
+* r/brandnew
 * r/CallOfDuty
 * r/cars
 * r/CODModernWarfare
