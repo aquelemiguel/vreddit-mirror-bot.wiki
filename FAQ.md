@@ -14,7 +14,7 @@ Additionally, Imgur's API **caps me at 1250 uploads** per day, although it feels
 It has consistently better quality. **[Here's a simplified explanation.](https://www.reddit.com/r/nonononoyes/comments/6xhai5/my_and_my_pups_narrow_miss_during_a_storm/dmg6xbh/)**
 
 ### Bad bot!
-This is counter-productive. If you're having any issues, use the [feedback button](https://www.reddit.com/message/compose?to=blinkroot).  
+This is counterproductive. If you're having any issues, use the [feedback button](https://www.reddit.com/message/compose?to=blinkroot).  
 If you're one of those *"Reddit is for people, not robots!"* type of person, block it. Way easier.
 
 ### Are you hosting this yourself?
