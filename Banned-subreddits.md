@@ -1,9 +1,11 @@
 Collecting these kinda makes me feel like a badass.
+* r/AK74
 * r/amateurradio
 * r/Android
 * r/AndroidGaming
 * r/AnimalsBeingBros
 * r/AnimalsBeingJerks
+* r/AR15
 * r/australia
 * r/aww
 * r/beer
@@ -21,11 +23,13 @@ Collecting these kinda makes me feel like a badass.
 * r/EliteDangerous
 * r/exmormon
 * r/ffxiv
+* r/FNFAL
 * r/food
 * r/funny
 * r/gifs
 * r/GooglePixel
 * r/greenday
+* r/Gundeals
 * r/guns
 * r/HadToHurt
 * r/holdmybeer
