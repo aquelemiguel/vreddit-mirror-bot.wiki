@@ -35,6 +35,7 @@ Collecting these kinda makes me feel like a badass.
 * r/holdmybeer
 * r/homeautomation
 * r/Infinitewarfare
+* r/iosgaming
 * r/magicTCG
 * r/MarioMaker
 * r/Minecraft
