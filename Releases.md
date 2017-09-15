@@ -1,6 +1,6 @@
 | Update | Changes |
 |:--------:|---------|
-| **v1.4.3** | • Fixed Streamable links: API suffered some changes
+| **v1.4.3** | • Fixed Streamable links: API suffered some changes<br>• Uploads are now logged for quicker issue solving
 | **v1.4.2** | • Fixed spacing of superscript text on mobile ([@NeatNit](https://github.com/NeatNit))<br>• Feedback link now correctly composes message ([@NeatNit](https://github.com/NeatNit))
 | **v1.4.1** | • Automatic cached media deletion after upload<br>• Tidied the code ([@tag-them](https://github.com/tag-them))
 | **v1.4** | • Uploads to Streamable for videos with sound!
