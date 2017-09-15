@@ -14,6 +14,7 @@ Collecting these kinda makes me feel like a badass.
 * r/blackops3
 * r/brandnew
 * r/CallOfDuty
+* r/CarAV
 * r/cars
 * r/CODModernWarfare
 * r/CODZombies
