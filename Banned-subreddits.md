@@ -58,6 +58,7 @@ Collecting these kinda makes me feel like a badass.
 * r/playark
 * r/philosophy
 * r/phoenix
+* r/popheads
 * r/Rabbits
 * r/radiohead
 * r/reactiongifs
