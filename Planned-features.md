@@ -1,1 +1,1 @@
-• YouTube mirror support for video type media
+* YouTube mirror support for video type media
