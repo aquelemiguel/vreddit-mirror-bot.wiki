@@ -68,6 +68,7 @@ Collecting these kinda makes me feel like a badass.
 * r/spaceengineers
 * r/splatoon
 * r/StoppedWorking
+* r/sweden
 * r/thelastofus
 * r/travel
 * r/Unexpected
