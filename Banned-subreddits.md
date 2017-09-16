@@ -41,6 +41,7 @@ Collecting these kinda makes me feel like a badass.
 * r/IASIP
 * r/Infinitewarfare
 * r/iosgaming
+* r/LearnJapanese
 * r/magicTCG
 * r/MarioMaker
 * r/Minecraft
@@ -51,6 +52,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Naruto
 * r/NASCAR
 * r/Neverwinter
+* r/newzealand
 * r/Overwatch_Memes
 * r/OWConsole
 * r/PandR
