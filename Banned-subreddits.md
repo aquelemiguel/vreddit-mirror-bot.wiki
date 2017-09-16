@@ -52,7 +52,6 @@ Collecting these kinda makes me feel like a badass.
 * r/Naruto
 * r/NASCAR
 * r/Neverwinter
-* r/newzealand
 * r/Overwatch_Memes
 * r/OWConsole
 * r/PandR
