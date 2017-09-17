@@ -42,6 +42,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Infinitewarfare
 * r/iosgaming
 * r/LearnJapanese
+* r/listentothis
 * r/magicTCG
 * r/MarioMaker
 * r/Minecraft
@@ -74,6 +75,7 @@ Collecting these kinda makes me feel like a badass.
 * r/travel
 * r/Unexpected
 * r/vainglorygame
+* r/vegan
 * r/WWII
 * r/xboxone
 * r/WhyWereTheyFilming
