@@ -22,4 +22,4 @@ This is counterproductive. If you're having any issues, [PM me](https://www.redd
 If you're just in the mood of hating stuff, block it.
 
 ## Are you hosting this yourself?
-Yes. If you wish to cover the electricity costs, [support me here](https://www.paypal.me/aquelemiguel/).
+Yes. If you wish to cover the electricity costs, [support me here](https://www.paypal.me/aquelemiguel/)!
