@@ -22,6 +22,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Denmark
 * r/DIY
 * r/DunderMifflin
+* r/dvdcollection
 * r/EDM
 * r/EliteDangerous
 * r/exmormon
