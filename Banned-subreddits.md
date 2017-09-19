@@ -18,6 +18,7 @@ Collecting these kinda makes me feel like a badass.
 * r/cars
 * r/CODModernWarfare
 * r/CODZombies
+* r/Coffee
 * r/d3fecttesting
 * r/dataisbeautiful
 * r/Denmark
