@@ -27,6 +27,7 @@ Collecting these kinda makes me feel like a badass.
 * r/EDM
 * r/EliteDangerous
 * r/exmormon
+* r/Eyebleach
 * r/ffxiv
 * r/flyfishing
 * r/FNFAL
