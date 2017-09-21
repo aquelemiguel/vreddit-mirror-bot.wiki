@@ -1,3 +1,7 @@
+## Why is this useful?
+A while ago, Reddit released its very own native video player - v.redd.it. Yet its support on plenty of apps and devices is limited.  
+This bot provides a mirror hosted on either Gfycat or Streamable: both Reddit-friendly platforms.
+
 ## How do I summon it?
 Reply `/u/vredditmirrorbot` on any valid submission and the bot will convert the content.  
 It also automatically detects new submissions on every subreddit, but is bound to miss some given the large influx of content.
