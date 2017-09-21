@@ -16,6 +16,7 @@ Collecting these kinda makes me feel like a badass.
 * r/CallOfDuty
 * r/CarAV
 * r/cars
+* r/Charlotte
 * r/CODModernWarfare
 * r/CODZombies
 * r/Coffee
