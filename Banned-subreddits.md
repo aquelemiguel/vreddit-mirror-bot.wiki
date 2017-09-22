@@ -84,6 +84,7 @@ Collecting these kinda makes me feel like a badass.
 * r/supremeclothing
 * r/sweden
 * r/thelastofus
+* r/Tools
 * r/travel
 * r/Unexpected
 * r/vainglorygame
