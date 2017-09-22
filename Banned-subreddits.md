@@ -51,6 +51,7 @@ Collecting these kinda makes me feel like a badass.
 * r/iosgaming
 * r/LearnJapanese
 * r/listentothis
+* r/Magic
 * r/magicTCG
 * r/MarioMaker
 * r/Minecraft
