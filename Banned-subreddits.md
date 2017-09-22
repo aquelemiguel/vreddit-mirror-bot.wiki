@@ -77,6 +77,7 @@ Collecting these kinda makes me feel like a badass.
 * r/retrobattlestations
 * r/Romania
 * r/sanantonio
+* r/SchoolIdolFestival
 * r/spaceengineers
 * r/splatoon
 * r/StoppedWorking
