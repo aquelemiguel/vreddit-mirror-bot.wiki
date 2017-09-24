@@ -9,6 +9,7 @@ Collecting these kinda makes me feel like a badass.
 * r/AR15
 * r/australia
 * r/aww
+* r/battlestations
 * r/beer
 * r/Bestbuy
 * r/BigBrother
@@ -75,6 +76,7 @@ Collecting these kinda makes me feel like a badass.
 * r/popheads
 * r/Rabbits
 * r/radiohead
+* r/raspberry_pi
 * r/reactiongifs
 * r/retrobattlestations
 * r/Romania
