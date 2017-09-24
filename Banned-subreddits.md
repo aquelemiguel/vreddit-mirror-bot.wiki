@@ -48,6 +48,7 @@ Collecting these kinda makes me feel like a badass.
 * r/homeautomation
 * r/IASIP
 * r/Infinitewarfare
+* r/ios
 * r/iosgaming
 * r/LearnJapanese
 * r/listentothis
