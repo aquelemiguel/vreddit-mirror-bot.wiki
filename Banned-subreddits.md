@@ -1,4 +1,5 @@
 Collecting these kinda makes me feel like a badass.
+* r/3Dprinting
 * r/AK74
 * r/amateurradio
 * r/Android
