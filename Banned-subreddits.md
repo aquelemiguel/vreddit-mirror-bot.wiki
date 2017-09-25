@@ -22,6 +22,7 @@ Collecting these kinda makes me feel like a badass.
 * r/CODModernWarfare
 * r/CODZombies
 * r/Coffee
+* r/coys
 * r/d3fecttesting
 * r/dataisbeautiful
 * r/Denmark
@@ -57,6 +58,7 @@ Collecting these kinda makes me feel like a badass.
 * r/listentothis
 * r/Magic
 * r/magicTCG
+* r/magicthecirclejerking
 * r/MarioMaker
 * r/Minecraft
 * r/motorcycles
