@@ -4,7 +4,8 @@ This bot provides a mirror hosted on either Gfycat or Streamable: both Reddit-fr
 
 ## How do I summon it?
 Reply `/u/vredditmirrorbot` on any valid submission and the bot will convert the content.  
-It also automatically detects new submissions on every subreddit, but is bound to miss some given the large influx of content.
+It also automatically detects new submissions on every subreddit, but is bound to miss some given the large influx of content.  
+If it doesn't reply in about 10 minutes, it's probably banned from the subreddit.
 
 ## I can't open any link?
 WEBM isn't supported if you're using an iOS device.  
