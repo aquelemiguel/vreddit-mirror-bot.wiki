@@ -38,6 +38,7 @@ Collecting these kinda makes me feel like a badass.
 * r/fo4
 * r/food
 * r/funny
+* r/gaming
 * r/gifs
 * r/GooglePixel
 * r/greenday
