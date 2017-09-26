@@ -11,4 +11,5 @@ Here's a list of **very handsome people** who supported me:
 | ------------- |:-------------:|:-----|
 | 11.11$ | Twesh Deshetty | *#serverless* |
 | 5.00$      | Matthew Shultz      |   *I love you you fucking fuck face*  |
+| 2.50£ | Dylan Myers | 乇乂ㄒ尺卂 ㄒ卄丨匚匚
 | 0.40€ | Dank memes      | *I don't have any more sorry* |
