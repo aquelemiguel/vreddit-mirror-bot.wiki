@@ -18,6 +18,7 @@ Collecting these kinda makes me feel like a badass.
 * r/CallOfDuty
 * r/CarAV
 * r/cars
+* r/castiron
 * r/Charlotte
 * r/CODModernWarfare
 * r/CODZombies
@@ -81,6 +82,7 @@ Collecting these kinda makes me feel like a badass.
 * r/radiohead
 * r/raspberry_pi
 * r/reactiongifs
+* r/redditmobile
 * r/retrobattlestations
 * r/Romania
 * r/sanantonio
