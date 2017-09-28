@@ -24,6 +24,7 @@ Collecting these kinda makes me feel like a badass.
 * r/CODZombies
 * r/Coffee
 * r/coys
+* r/crossdressing
 * r/d3fecttesting
 * r/dataisbeautiful
 * r/Denmark
