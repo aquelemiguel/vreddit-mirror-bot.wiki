@@ -27,6 +27,7 @@ Collecting these kinda makes me feel like a badass.
 * r/crossdressing
 * r/d3fecttesting
 * r/dataisbeautiful
+* r/dbz
 * r/Denmark
 * r/DIY
 * r/DunderMifflin
@@ -83,6 +84,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Rabbits
 * r/radiohead
 * r/raspberry_pi
+* r/reactgirls
 * r/reactiongifs
 * r/redditmobile
 * r/retrobattlestations
