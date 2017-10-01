@@ -75,6 +75,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Overwatch_Memes
 * r/OWConsole
 * r/PandR
+* r/paragon
 * r/PeopleFuckingDying
 * r/PFJerk
 * r/philosophy
