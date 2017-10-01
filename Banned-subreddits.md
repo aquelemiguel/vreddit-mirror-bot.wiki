@@ -75,9 +75,10 @@ Collecting these kinda makes me feel like a badass.
 * r/OWConsole
 * r/PandR
 * r/PeopleFuckingDying
-* r/playark
+* r/PFJerk
 * r/philosophy
 * r/phoenix
+* r/playark
 * r/popheads
 * r/Rabbits
 * r/radiohead
