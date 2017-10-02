@@ -7,6 +7,7 @@ Collecting these kinda makes me feel like a badass.
 * r/AnimalsBeingBros
 * r/AnimalsBeingJerks
 * r/AR15
+* r/Atlanta
 * r/australia
 * r/aww
 * r/battlestations
@@ -54,6 +55,7 @@ Collecting these kinda makes me feel like a badass.
 * r/holdmybeer
 * r/homeautomation
 * r/IASIP
+* r/im14andthisisdeep
 * r/Infinitewarfare
 * r/ios
 * r/iosgaming
