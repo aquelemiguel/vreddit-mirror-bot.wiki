@@ -29,6 +29,7 @@ Collecting these kinda makes me feel like a badass.
 * r/crossdressing
 * r/d3fecttesting
 * r/dataisbeautiful
+* r/datingoverthirty
 * r/dbz
 * r/Denmark
 * r/DIY
@@ -62,6 +63,8 @@ Collecting these kinda makes me feel like a badass.
 * r/iosgaming
 * r/LearnJapanese
 * r/listentothis
+* r/MacOS
+* r/MadeMeSmile
 * r/Magic
 * r/magicTCG
 * r/magicthecirclejerking
