@@ -61,6 +61,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Infinitewarfare
 * r/ios
 * r/iosgaming
+* r/kotk
 * r/LearnJapanese
 * r/listentothis
 * r/MacOS
@@ -86,6 +87,7 @@ Collecting these kinda makes me feel like a badass.
 * r/PFJerk
 * r/philosophy
 * r/phoenix
+* r/Pizza
 * r/playark
 * r/popheads
 * r/Rabbits
@@ -98,6 +100,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Romania
 * r/sanantonio
 * r/SchoolIdolFestival
+* r/Shadowverse
 * r/spaceengineers
 * r/splatoon
 * r/StoppedWorking
