@@ -63,6 +63,7 @@ Collecting these kinda makes me feel like a badass.
 * r/iosgaming
 * r/kotk
 * r/LearnJapanese
+* r/lifehacks
 * r/listentothis
 * r/MacOS
 * r/MadeMeSmile
