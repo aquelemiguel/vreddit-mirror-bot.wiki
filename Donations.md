@@ -16,5 +16,5 @@ Here's a list of **very handsome people** who supported me:
 | 2.50£ | Dylan Myers | 乇乂ㄒ尺卂 ㄒ卄丨匚匚 |
 | 2.00€ | Arthur Corona | |
 | 2.00$ | Esperanza Velazquez | Good bot. 💜 |
-| 2.00$ | Thanks for actually letting me view stuff on mobile! You're the super best. |
+| 2.00$ | Zachary Bundy | Thanks for actually letting me view stuff on mobile! You're the super best. |
 | 0.40€ | Dank memes      | I don't have any more sorry |
