@@ -17,6 +17,7 @@ Collecting these kinda makes me feel like a badass.
 * r/BigBrother
 * r/blackops3
 * r/brandnew
+* r/Brawlstars
 * r/CallOfDuty
 * r/CarAV
 * r/cars
