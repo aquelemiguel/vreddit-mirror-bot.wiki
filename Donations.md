@@ -9,6 +9,7 @@ Here's a list of **very handsome people** who supported me:
 
 | Amount | Name | Message |
 | :------------ |:-------------|:-----|
+| 15.00$ | Kevin Berger | Good bot. |
 | 11.11$ | Twesh Deshetty | #serverless |
 | 10.22$ | James Davison | Fuck window phone, literally cannot run any vreddit vid at all, thank you for making this bot |
 | 5.00$ | Christopher Maiden | Thank you for doing us a great service. |
