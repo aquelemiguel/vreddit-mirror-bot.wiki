@@ -1,6 +1,6 @@
 | Update | Changes |
 |:--------:|---------|
-| **v1.5.1** | • Streamable should be back online!<br>• To avoid bans, no longer converts NSFW content.
+| **v1.5.1** | • Streamable should be back online!<br>• To avoid bans, no longer converts NSFW content
 | **v1.5** | • You can now mention the bot and it'll mirror!<br>• Based on feedback, greatly reduced reply text
 | **v1.4.3** | • Uploads are now logged for quicker issue solving<br>• Superscript actually solved this time
 | **v1.4.2** | • Fixed spacing of superscript text on mobile ([@NeatNit](https://github.com/NeatNit))<br>• Feedback link now correctly composes message ([@NeatNit](https://github.com/NeatNit))
