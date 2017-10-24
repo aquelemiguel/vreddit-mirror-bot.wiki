@@ -105,9 +105,11 @@ Collecting these kinda makes me feel like a badass.
 * r/Shadowverse
 * r/spaceengineers
 * r/splatoon
+* r/startrek
 * r/StoppedWorking
 * r/supremeclothing
 * r/sweden
+* r/teslamotors
 * r/thelastofus
 * r/Tools
 * r/travel
