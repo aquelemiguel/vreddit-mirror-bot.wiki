@@ -28,12 +28,14 @@ Collecting these kinda makes me feel like a badass.
 * r/Coffee
 * r/coys
 * r/crossdressing
+* r/csgo
 * r/d3fecttesting
 * r/dataisbeautiful
 * r/datingoverthirty
 * r/dbz
 * r/Denmark
 * r/DIY
+* r/DragonsDogma
 * r/DunderMifflin
 * r/dvdcollection
 * r/EDM
@@ -116,6 +118,7 @@ Collecting these kinda makes me feel like a badass.
 * r/Unexpected
 * r/vainglorygame
 * r/vegan
+* r/vinyl
 * r/WWII
 * r/xboxone
 * r/WhyWereTheyFilming
