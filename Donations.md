@@ -18,4 +18,5 @@ Here's a list of **very handsome people** who supported me:
 | 2.00€ | Arthur Corona | |
 | 2.00$ | Esperanza Velazquez | Good bot. 💜 |
 | 2.00$ | Zachary Bundy | Thanks for actually letting me view stuff on mobile! You're the super best. |
+| 1.00€ | Cem Yilmaz | Never needed the bot so far, but it's nice to see someone create something to help others :D |
 | 0.40€ | Dank memes      | I don't have any more sorry |
