@@ -12,6 +12,7 @@ Here's a list of **very handsome people** who supported me:
 | 15.00$ | Kevin Berger | Good bot. |
 | 11.11$ | Twesh Deshetty | #serverless |
 | 10.22$ | James Davison | Fuck window phone, literally cannot run any vreddit vid at all, thank you for making this bot |
+| 10.00$ | Kirill Voloshin | Fuck v. reddit |
 | 5.00$ | Christopher Maiden | Thank you for doing us a great service. |
 | 5.00$ | Matthew Shultz      | I love you you fucking fuck face |
 | 2.50£ | Dylan Myers | 乇乂ㄒ尺卂 ㄒ卄丨匚匚 |
