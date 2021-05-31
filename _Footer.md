@@ -1,1 +1,0 @@
-Feeling a severe urge to support this project? [Head on over here.](https://www.paypal.me/aquelemiguel/)
